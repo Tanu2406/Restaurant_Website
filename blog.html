@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+      <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="blog.css">
+
+  <!-- Font Awesome -->
+<script src="https://kit.fontawesome.com/af1b228bbb.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="navbar">
+    <div class="nav-container">
+     <div class="logo">
+        <i class="fas fa-utensils"></i>
+        <h2>Yummify</h2>
+      </div>
+
+      <!-- Search (Mobile) -->
+      <div class="mobile-search">
+        <input type="text" placeholder="Search">
+        <i class="fas fa-magnifying-glass"></i>
+      </div>
+
+      <!-- Menu (Desktop) -->
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+        <div class="search-box">
+          <input type="text" placeholder="Search">
+          <i class="fas fa-magnifying-glass"></i>
+        </div>
+        <a href="#" class="btn">Login</a>
+      </div>
+
+      <!-- Hamburger -->
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="reservation.html">Reservation</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" class="btn">Login</a>
+    </div>
+  </nav>
+    <section class="blog">
+  <div class="container">
+    <h2 class="title">Yummify Blog</h2>
+    <p class="subtitle">Get tips, stories, and updates straight from our kitchen and community.</p>
+
+    <div class="grid" id="blogGrid">
+      <!-- Cards will be injected here with JS -->
+    </div>
+  </div>
+</section>
+<footer>
+    <div class="footer-container">
+      <!-- Branding -->
+      <div>
+        <h3>Let’s Stay Connected 📱</h3>
+        <p>Follow us on social media and get exclusive offers every week!</p>
+      </div>
+
+      <!-- Social Media -->
+      <div>
+        <h4>Connect with us</h4>
+        <div class="social-icons">
+          <a href="#" class="facebook" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+       <div>
+        <h4>Quick Links</h4>
+        <div class="quick-links">
+       <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+        </div>
+        
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h4>Contact Us</h4>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ support@yummify.in</p>
+        <p>📍 Mumbai, India</p>
+      </div>
+    </div>
+    
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      © <span id="year"></span> Yummify. All rights reserved.
+    </div>
+  </footer>
+
+<script src="blog.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
